@@ -1,0 +1,6 @@
+{
+  "name": "CARSS Hospitality Operating System Onboarding",
+  "description": "The official, constitutional, authority-driven onboarding wizard and initialization system for the CARSS Hospitality Operating System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
