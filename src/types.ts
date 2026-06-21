@@ -58,3 +58,34 @@ export interface AuditLog {
   payload: string;
   created_at: string;
 }
+
+export type CARSSRole = "superadmin" | "ceo" | "manager" | "staff";
+
+export interface RoleDefinition {
+  role: CARSSRole;
+  level: number;
+  label: string;
+  description: string;
+}
+
+export interface AppRoute {
+  path: string;
+  label: string;
+  territory: string;
+  requiredRole: CARSSRole;
+  constitutionalDependency: string;
+  futureDataDependency: string;
+}
+
+export interface SidebarItem {
+  path: string;
+  label: string;
+  icon: string;
+  requiredRole: CARSSRole;
+}
+
+export interface NavigationGroup {
+  id: string;
+  groupTitle: string;
+  items: SidebarItem[];
+}

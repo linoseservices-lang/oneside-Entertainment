@@ -160,7 +160,7 @@ export function Step6Catalog({ onNext, onBack, initialCatalogItems }: Step6Props
           };
         });
       } else if (imageFile) {
-        setAnalysisLogs("Uploading and parsing image buffers...");
+        setAnalysisLogs(prev => [...prev, "Uploading and parsing image buffers..."]);
         base64String = await new Promise<string>((resolve, reject) => {
           const reader = new FileReader();
           reader.readAsDataURL(imageFile);
